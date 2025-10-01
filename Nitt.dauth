@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NIT Mess Dashboard — Replica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f6f6f8;--card:#fff;--accent:#1b1f23;--muted:#6b7280;--nav:#111827}
+    *{box-sizing:border-box;font-family:Inter,system-ui,Segoe UI,Roboto,-apple-system,Arial}
+    body{margin:0;background:var(--bg);color:var(--accent)}
+    header{background:#111; color:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:42px;height:42px;border-radius:6px}
+    .top-nav{display:flex;gap:28px;align-items:center;font-weight:600}
+    .top-right{display:flex;align-items:center;gap:8px}
+    .container{display:flex;min-height:calc(100vh - 64px)}
+    nav.sidebar{width:220px;background:#fff;border-right:1px solid #e6e6e9;padding:18px}
+    nav.sidebar ul{list-style:none;padding:0;margin:0}
+    nav.sidebar li{padding:10px 6px;color:var(--muted)}
+    nav.sidebar li.active{color:var(--accent);font-weight:600}
+    main{flex:1;padding:40px}
+    .card{background:var(--card);max-width:760px;margin:24px auto;padding:28px;border-radius:12px;box-shadow:0 8px 20px rgba(20,20,30,0.06);text-align:center}
+    .card h2{margin:0 0 6px;font-size:20px}
+    .card p{margin:8px 0;color:var(--muted)}
+    /* small screens */
+    @media (max-width:700px){
+      nav.sidebar{display:none}
+      .top-nav{gap:14px}
+      .card{margin:18px 14px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="https://via.placeholder.com/90x90.png?text=NIT" alt="logo">
+      <div>
+        <div style="font-weight:700">NIT Dashboard</div>
+        <div style="font-size:12px;color:#cbd5e1">dashboard.nitt.edu (replica)</div>
+      </div>
+    </div>
+
+    <div style="display:flex;align-items:center;gap:24px">
+      <nav class="top-nav">
+        <div>Club</div>
+        <div>Bills</div>
+        <div style="text-decoration:underline;">Mess</div>
+      </nav>
+
+      <div class="top-right">
+        <div style="text-align:right;line-height:1">
+          <div style="font-size:13px">Hello,</div>
+          <div style="font-weight:700">Latesh sindhiya</div>
+        </div>
+        <div style="width:36px;height:36px;border-radius:6px;background:#ff4d4f;color:#fff;display:flex;align-items:center;justify-content:center">LS</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <nav class="sidebar">
+      <ul>
+        <li class="active">Mess</li>
+        <li>Home</li>
+        <li>Mess Registration</li>
+        <li>Feedback</li>
+        <li>Mess Ratings</li>
+      </ul>
+    </nav>
+
+    <main>
+      <div class="card">
+        <h2>Hi, Latesh sindhiya (205125052).</h2>
+        <p style="font-weight:600">You have been allocated MMIIFF Mess for October 2025.</p>
+        <hr style="margin-top:18px;border:none;border-top:1px solid #eef2f7">
+      </div>
+
+      <!-- extra white space like the screenshot -->
+      <div style="height:420px"></div>
+    </main>
+  </div>
+
+</body>
+</html>
